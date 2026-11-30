@@ -2,7 +2,7 @@ name: check-username
 
 on:
   schedule:
-    - cron: "*/20w * * * *"
+    - cron: "*/20 * * * *"
   workflow_dispatch:
     inputs:
       test_notify:
